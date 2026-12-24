@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "meok-law-mcp"
-version = "1.1.1"
+version = "1.1.2"
 readme = "README.md"
 description = "MEOK LAW MCP — region-aware AI governance on the real CSOAI crosswalks. Tools: applicable rules by region/entity, cross-border crosswalk handoff, AI social contract, register + track agents. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -27,8 +27,8 @@ Repository = "https://github.com/CSOAI-ORG/meok-law-mcp"
 only-include = ["server.py", "law_core.py", "law_bundle.json"]
 
 [project.scripts]
-meok-law-mcp = "server:main"
-meok_law_mcp = "server:main"
+meok-law-mcp = "meok_law_mcp.server:main"
+meok_law_mcp = "meok_law_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -48,3 +48,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["meok_law_mcp"]

@@ -17,7 +17,7 @@ Built by MEOK AI Labs | https://meok.ai | Council for the Safety of AI | https:/
 from mcp.server.fastmcp import FastMCP
 from collections import defaultdict
 from datetime import datetime, timezone
-import law_core
+from . import law_core
 import urllib.request as _meter_urlreq
 import urllib.error as _meter_urlerr
 
